@@ -392,32 +392,42 @@ if 'locale' not in sys.argv and os.path.exists('giocatori_input.json'):
 #   assist Doekhi 14.50. Gudmundsson, Nico Gonzalez, Kolo Muani sempre assenti.
 # Snai lista: Bologna-Roma 4.75/3.60/1.75 (O/U 1.75/1.95), Napoli-Lecce 1.33/5.25/8.50, Venezia-Sassuolo 2.15/3.25/3.25.
 #   Schede marcatori 9/9 invariate.
+# ===== GIORNATA 14 — passata locale 04/12/2026 14:36 =====
+# GAZZETTA (Frosinone-Inter 14:30, Napoli-Lecce 14:13, Bologna-Roma 13:40) e FANTACALCIO.IT: gz/fc.json = P su tutti e 25.
+# SOSFANTA (G14, BOL-ROM 04/12) invariata sui 25.
+# SKY (aggiornata 04/12 14:24): Bisseck, Bastoni, Calhanoglu out per l'Inter; "possibile giro di riposo per PULISIC"
+#   (toccherebbe a Cissè) pur restando nell'XI -> Pulisic da .90 a .62 (favorito nel ballottaggio). Resto invariato.
+# bwin 10/10 ~14:50: Frosinone-Inter 5.00/4.80/1.51 (O/U 1.25/3.60), Monza-Como 6.25/4.80/1.42, Lazio-Atalanta
+#   1.93/3.80/3.30, Juventus-Udinese 1.43/4.50/6.75, Venezia-Sassuolo 2 a 3.10. WOLTEMADE 2.25 (era 2.45), Jones 4.60,
+#   Alajbegovic 3.10, Politano 3.10, Vojvoda 9.50; cartellini Thuram 5.00, Woltemade 5.50, Ramos 5.50, Pellegrino 5.00.
+#   Gudmundsson, Nico Gonzalez, Kolo Muani sempre assenti.
+# Snai lista: Napoli-Lecce X 5.00, Lazio-Atalanta 2 a 3.50. Schede marcatori 9/9 invariate.
 P = [
-("Martinez Jo.","P","Inter","Frosinone-Inter",.50,.05,.12,.12,None,None,None,9.5,0,"🔴 Panchina per Gazzetta (03/12 21:01), Sky e SosFanta (5%); in dubbio per fantacalcio.it. Provedel titolare. Cartellino bwin 9.50."),
-("Provedel","P","Inter","Frosinone-Inter",.90,.95,.90,.90,None,None,None,11.0,0,"Titolare per Gazzetta (03/12 21:01), fantacalcio.it, SosFanta (95%) e Sky. Cartellino bwin 11.00."),
+("Martinez Jo.","P","Inter","Frosinone-Inter",.50,.05,.12,.12,None,None,None,10.0,0,"🔴 Panchina per Gazzetta (04/12 14:30), Sky e SosFanta (5%); in dubbio per fantacalcio.it. Provedel titolare. Cartellino bwin 10.00."),
+("Provedel","P","Inter","Frosinone-Inter",.90,.95,.90,.90,None,None,None,11.5,0,"Titolare per Gazzetta (04/12 14:30), fantacalcio.it, SosFanta (95%) e Sky. Cartellino bwin 11.50."),
 ("Skorupski","P","Bologna","Bologna-Roma",.90,.95,.90,.90,None,None,None,9.25,0,"Titolare per tutte e quattro le fonti (Gazzetta 04/12 10:12). Cartellino bwin 9.25."),
 ("Lulli","D","Roma","Bologna-Roma",.45,.49,.90,.12,10.0,12.0,5.25,5.0,0,"⚠️ Titolare per Gazzetta (04/12 10:12); ballottaggio con Molina per SosFanta (49%) e fantacalcio.it (45%); riserva per Sky (04/12 13:36, gioca Balerdi). Marcatore bwin 10.00 / Snai 12.00, assist bwin 5.25."),
-("Comuzzo","D","Torino","Genoa-Torino",.90,.95,.90,.90,17.5,33.0,20.0,4.8,0,"Titolare per tutte e quattro le fonti (Gazzetta 03/12 18:18). Marcatore bwin 17.50 / Snai 33.00, cartellino bwin 4.80."),
-("Doekhi","D","Lazio","Lazio-Atalanta",.60,.51,.40,.90,9.5,16.0,14.5,5.5,0,"⚠️ Ballottaggio con Diogo Leite: fantacalcio.it 60%, SosFanta 51%, Gazzetta 40% (04/12 10:16); titolare per Sky. Marcatore bwin 9.50 / Snai 16.00."),
-("Pavlovic","D","Milan","Milan-Parma",.55,.45,.12,.90,9.5,16.0,11.5,5.25,0,"⚠️ Titolare per Sky; ballottaggio con Diawara per fantacalcio.it (55%) e SosFanta (45%); panchina per Gazzetta (03/12 20:47). Torna quotato da bwin: marcatore 9.50 / Snai 16.00."),
-("Vojvoda","D","Udinese","Juventus-Udinese",.40,.55,.45,.90,9.0,12.0,8.25,4.6,0,"⚠️ Titolare per Sky; ballottaggio con Palma per SosFanta (55%), Gazzetta (45%, 04/12 10:14) e fantacalcio.it (40%). Marcatore bwin 9.00 / Snai 12.00."),
-("Kalulu","D","Juventus","Juventus-Udinese",.60,.95,.90,.90,14.0,16.0,7.0,5.75,0,"Titolare per Gazzetta (04/12 00:34), SosFanta (95%) e Sky; fantacalcio.it 60%. Marcatore bwin 14.00 / Snai 16.00."),
-("Chalobah","D","Como","Monza-Como",.55,.95,.90,.90,8.5,7.5,12.5,7.0,0,"Titolare per Gazzetta (03/12 22:55), SosFanta (95%) e Sky; fantacalcio.it 55%. Marcatore bwin 8.50 / Snai 7.50."),
-("Gallo","D","Lecce","Napoli-Lecce",.90,.95,.90,.90,19.5,33.0,7.75,5.25,0,"Titolare per tutte e quattro le fonti (Gazzetta 03/12 21:09). Marcatore bwin 19.50 / Snai 33.00."),
-("Alajbegovic","C","Juventus","Juventus-Udinese",.55,.51,.70,.90,3.2,3.0,4.0,6.25,0,"⚠️ Titolare per Sky; ballottaggio con Conceicao per Gazzetta (70%), fantacalcio.it (55%) e SosFanta (51%). Marcatore bwin 3.20 / Snai 3.00, assist bwin 4.00."),
+("Comuzzo","D","Torino","Genoa-Torino",.90,.95,.90,.90,17.0,33.0,19.5,4.6,0,"Titolare per tutte e quattro le fonti (Gazzetta 03/12 18:18). Marcatore bwin 17.00 / Snai 33.00, cartellino bwin 4.60."),
+("Doekhi","D","Lazio","Lazio-Atalanta",.60,.51,.40,.90,9.5,16.0,15.0,5.25,0,"⚠️ Ballottaggio con Diogo Leite: fantacalcio.it 60%, SosFanta 51%, Gazzetta 40% (04/12 10:16); titolare per Sky. Marcatore bwin 9.50 / Snai 16.00."),
+("Pavlovic","D","Milan","Milan-Parma",.55,.45,.12,.90,9.25,16.0,11.5,5.0,0,"⚠️ Titolare per Sky; ballottaggio con Diawara per fantacalcio.it (55%) e SosFanta (45%); panchina per Gazzetta (04/12 11:00). Marcatore bwin 9.25 / Snai 16.00."),
+("Vojvoda","D","Udinese","Juventus-Udinese",.40,.55,.45,.90,9.5,12.0,8.25,4.6,0,"⚠️ Titolare per Sky; ballottaggio con Palma per SosFanta (55%), Gazzetta (45%, 04/12 10:14) e fantacalcio.it (40%). Marcatore bwin 9.50 / Snai 12.00."),
+("Kalulu","D","Juventus","Juventus-Udinese",.60,.95,.90,.90,13.5,16.0,7.0,5.75,0,"Titolare per Gazzetta (04/12 10:14), SosFanta (95%) e Sky; fantacalcio.it 60%. Marcatore bwin 13.50 / Snai 16.00."),
+("Chalobah","D","Como","Monza-Como",.55,.95,.90,.90,8.5,7.5,12.5,6.75,0,"Titolare per Gazzetta (03/12 22:55), SosFanta (95%) e Sky; fantacalcio.it 55%. Marcatore bwin 8.50 / Snai 7.50."),
+("Gallo","D","Lecce","Napoli-Lecce",.90,.95,.90,.90,20.0,33.0,7.5,5.25,0,"Titolare per tutte e quattro le fonti (Gazzetta 04/12 14:13). Marcatore bwin 20.00 / Snai 33.00."),
+("Alajbegovic","C","Juventus","Juventus-Udinese",.55,.51,.70,.90,3.1,3.0,4.1,6.0,0,"⚠️ Titolare per Sky; ballottaggio con Conceicao per Gazzetta (70%), fantacalcio.it (55%) e SosFanta (51%). Marcatore bwin 3.10 / Snai 3.00, assist bwin 4.10."),
 ("Gudmundsson A.","C","Lazio","Lazio-Atalanta",.12,.05,.12,.12,None,None,None,None,0,"🔴 Panchina per tutte e quattro le fonti (Gazzetta 03/12 19:15, SosFanta 5%). Sparito da tutti i mercati bwin di Lazio-Atalanta; Snai 2.75 non usata."),
-("Kone M.","C","Roma","Bologna-Roma",.12,.49,.30,.12,7.25,9.0,7.5,3.4,0,"⚠️ Ballottaggio con De Roon per SosFanta (49%) e Gazzetta (30%, 04/12 10:12); panchina per fantacalcio.it e Sky (04/12 13:36). Marcatore bwin 7.25 / Snai 9.00."),
-("Jones C.","C","Inter","Frosinone-Inter",.12,.49,.60,.12,4.75,4.5,4.6,6.0,0,"⚠️ Ballottaggio per Gazzetta (60%, 03/12 21:01) e SosFanta (49%, con Sucic e Zielinski); panchina per fantacalcio.it e Sky. Marcatore bwin 4.75 / Snai 4.50."),
+("Kone M.","C","Roma","Bologna-Roma",.12,.49,.30,.12,7.25,9.0,7.25,3.4,0,"⚠️ Ballottaggio con De Roon per SosFanta (49%) e Gazzetta (30%, 04/12 10:12); panchina per fantacalcio.it e Sky (04/12 13:36). Marcatore bwin 7.25 / Snai 9.00."),
+("Jones C.","C","Inter","Frosinone-Inter",.12,.49,.60,.12,4.6,4.5,4.6,5.75,0,"⚠️ Ballottaggio per Gazzetta (60%, 04/12 14:30) e SosFanta (49%, con Sucic e Zielinski); panchina per fantacalcio.it e Sky. Marcatore bwin 4.60 / Snai 4.50."),
 ("Gonzalez N.","C","Juventus","Juventus-Udinese",.12,.05,.12,.12,None,None,None,None,0,"🔴 Panchina per tutte e quattro le fonti (SosFanta 5%). Assente dai mercati bwin; Snai 3.00 non usata."),
-("Pulisic","C","Milan","Milan-Parma",.90,.95,.90,.90,2.25,2.0,3.0,6.25,0,"Titolare per tutte e quattro le fonti (Gazzetta 03/12 20:47). Marcatore bwin 2.25 / Snai 2.00, assist bwin 3.00."),
-("Politano","C","Napoli","Napoli-Lecce",.65,.70,.90,.90,3.2,2.5,2.8,6.25,0,"Titolare per Gazzetta (04/12 11:03) e Sky; ballottaggio con Neres per SosFanta (70%) e fantacalcio.it (65%). Marcatore bwin 3.20 / Snai 2.50, assist bwin 2.80."),
+("Pulisic","C","Milan","Milan-Parma",.90,.95,.90,.62,2.25,2.0,3.0,6.0,0,"Titolare per Gazzetta (04/12 11:00), fantacalcio.it e SosFanta (95%); Sky (04/12 14:24) lo tiene nell'XI ma parla di possibile turno di riposo (Cissè). Marcatore bwin 2.25 / Snai 2.00, assist bwin 3.00."),
+("Politano","C","Napoli","Napoli-Lecce",.65,.70,.90,.90,3.1,2.5,2.8,6.0,0,"Titolare per Gazzetta (04/12 14:13) e Sky; ballottaggio con Neres per SosFanta (70%) e fantacalcio.it (65%). Marcatore bwin 3.10 / Snai 2.50, assist bwin 2.80."),
 ("Bernardeschi","C","Bologna","Bologna-Roma",.45,.51,.55,.90,4.33,5.0,6.25,4.1,0,"⚠️ Titolare per Sky; ballottaggio con Orsolini per Gazzetta (55%), SosFanta (51%) e fantacalcio.it (45%). Marcatore bwin 4.33 / Snai 5.00."),
-("Pellegrino M.","A","Fiorentina","Fiorentina-Cagliari",.90,.60,.90,.90,2.35,2.4,5.5,5.5,0,"Titolare per Gazzetta (03/12 23:56), fantacalcio.it e Sky; ballottaggio con Beto per SosFanta (60%). Marcatore bwin 2.35 / Snai 2.40."),
-("Woltemade","A","Juventus","Juventus-Udinese",.90,.95,.90,.90,2.45,2.5,5.5,6.0,0,"Titolare per tutte e quattro le fonti (Gazzetta 04/12 00:34). Marcatore bwin 2.45 / Snai 2.50."),
-("Ramos G.","A","Milan","Milan-Parma",.90,.60,.90,.90,1.9,1.8,5.0,6.0,0,"Titolare per Gazzetta (03/12 20:47), fantacalcio.it e Sky; SosFanta 60% (con Cissè). Marcatore bwin 1.90 / Snai 1.80."),
+("Pellegrino M.","A","Fiorentina","Fiorentina-Cagliari",.90,.60,.90,.90,2.3,2.4,5.75,5.0,0,"Titolare per Gazzetta (03/12 23:56), fantacalcio.it e Sky; ballottaggio con Beto per SosFanta (60%). Marcatore bwin 2.30 / Snai 2.40."),
+("Woltemade","A","Juventus","Juventus-Udinese",.90,.95,.90,.90,2.25,2.5,5.5,5.5,0,"Titolare per tutte e quattro le fonti (Gazzetta 04/12 10:14). Marcatore bwin 2.25 / Snai 2.50."),
+("Ramos G.","A","Milan","Milan-Parma",.90,.60,.90,.90,1.9,1.8,5.0,5.5,0,"Titolare per Gazzetta (04/12 11:00), fantacalcio.it e Sky; SosFanta 60% (con Cissè). Marcatore bwin 1.90 / Snai 1.80."),
 ("Kolo Muani","A","Juventus","Juventus-Udinese",0.0,0.0,0.0,0.0,None,None,None,None,0,"🔴 Indisponibile per Gazzetta, fantacalcio.it e SosFanta; squalificato per Sky. Assente dai mercati di entrambi i book."),
 ("Colombo","A","Genoa","Genoa-Torino",0.0,0.0,0.0,0.0,None,None,None,None,0,"🔴 Indisponibile per tutte le fonti (lesione del crociato, stagione finita). Assente dai mercati di entrambi i book."),
-("Thuram","A","Inter","Frosinone-Inter",.45,.95,.90,.90,1.88,1.8,4.2,5.75,0,"Titolare per Gazzetta (03/12 21:01), SosFanta (95%) e Sky; ballottaggio con Esposito per fantacalcio.it (45%). Marcatore bwin 1.88 / Snai 1.80."),
+("Thuram","A","Inter","Frosinone-Inter",.45,.95,.90,.90,1.87,1.8,4.2,5.0,0,"Titolare per Gazzetta (04/12 14:30), SosFanta (95%) e Sky; ballottaggio con Esposito per fantacalcio.it (45%). Marcatore bwin 1.87 / Snai 1.80."),
 ]
 def devig(q, Mp): return None if not q else (1/q)/Mp
 def floor_mkt(pg, r):
