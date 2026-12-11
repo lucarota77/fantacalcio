@@ -1,6 +1,6 @@
 {
  "giornata": "15",
- "rilevate": "2026-12-11T15:44+01:00",
+ "rilevate": "2026-12-11T16:43+01:00",
  "fonte": "bwin + Snai (browser, passata locale)",
  "partite": {
   "Juventus-Monza": "lun 14/12 20:45",
@@ -30,7 +30,7 @@
    "qg": 3.0,
    "qgs": 2.75,
    "qa": 3.9,
-   "qc": 5.25
+   "qc": 6.0
   },
   "Kalulu": {
    "qg": 12.5,
@@ -105,7 +105,7 @@
    "qc": 3.8
   },
   "Vojvoda": {
-   "qg": 7.0,
+   "qg": 6.5,
    "qgs": 7.5,
    "qa": 5.75,
    "qc": 5.5
@@ -160,7 +160,7 @@
    },
    "snai": {
     "odds": [
-     3.1,
+     3.0,
      3.6,
      2.25
     ],

@@ -453,6 +453,12 @@ if 'locale' not in sys.argv and os.path.exists('giocatori_input.json'):
 #   Gudmundsson, Thuram, Kolo Muani sempre assenti.
 # Snai lista 9/10: Cagliari 2.70/3.10, Lecce 2.70, Inter-Torino 1.25/6.50/11.00, Atalanta-Genoa 2 a 3.75 (O/U 1.65/2.10);
 #   Lazio-Roma dalla scheda 3.60/3.50/2.00 (era 1.95). Marcatori 8/8 invariati.
+# ===== GIORNATA 15 — passata locale 11/12/2026 16:36 =====
+# GAZZETTA 23/25, FANTACALCIO.IT e statistiche invariati (git diff vuoto, P allineata). SOSFANTA invariata.
+# SKY (aggiornata 11/12 16:36) invariata sui 25.
+# bwin 10/10 ~16:45: 1X2 e O/U invariati. VOJVODA 6.50 (era 7.00); cartellino Alajbegovic 6.00 (era 5.25). Resto
+#   invariato. Gudmundsson, Thuram, Kolo Muani sempre assenti.
+# Snai lista 9/10: Udinese 3.00 (era 3.10); Lazio-Roma dalla scheda 3.60/3.50/2.00 invariata. Marcatori 8/8 invariati.
 P = [
 ("Martinez Jo.","P","Inter","Inter-Torino",.90,.95,.90,.90,None,None,None,15.0,0,"Titolare per tutte e quattro le fonti: Sky (11/12 15:36), Gazzetta (11/12 13:38), SosFanta 95%. Cartellino bwin 15.00."),
 ("Provedel","P","Inter","Inter-Torino",.90,.05,.12,.12,None,None,None,17.0,0,"Panchina per Gazzetta (11/12 13:38), Sky (11/12 15:36) e SosFanta (5%); solo fantacalcio.it lo dà titolare. Cartellino bwin 17.00."),
@@ -461,11 +467,11 @@ P = [
 ("Comuzzo","D","Torino","Inter-Torino",.90,.95,.90,.90,18.5,33.0,20.0,4.6,0,"Titolare per tutte e quattro le fonti (Gazzetta 11/12 13:38). Marcatore bwin 18.50 / Snai 33.00, cartellino bwin 4.60."),
 ("Doekhi","D","Lazio","Lazio-Roma",.90,.55,.12,.12,13.5,16.0,16.0,3.0,0,"⚠️ Ballottaggio con Diogo Leite: titolare per fantacalcio.it, SosFanta 55%; panchina per Gazzetta (11/12 13:14) e Sky. Marcatore bwin 13.50 / Snai 16.00."),
 ("Pavlovic","D","Milan","Napoli-Milan",.90,.95,.90,.12,15.0,25.0,17.5,3.6,0,"Titolare per Gazzetta (11/12 10:39), fantacalcio.it e SosFanta (95%); panchina per Sky (Tomori). Marcatore bwin 15.00 / Snai 25.00, cartellino bwin 3.60."),
-("Vojvoda","D","Udinese","Udinese-Frosinone",.55,.95,.12,.90,7.0,7.5,5.75,5.5,0,"⚠️ Gazzetta (11/12 12:48) ora lo mette in panchina; titolare per SosFanta (95%) e Sky, fantacalcio.it 55%. Marcatore bwin 7.00 / Snai 7.50. Si gioca stasera alle 20:45."),
+("Vojvoda","D","Udinese","Udinese-Frosinone",.55,.95,.12,.90,6.5,7.5,5.75,5.5,0,"⚠️ Gazzetta (11/12 12:48) ora lo mette in panchina; titolare per SosFanta (95%) e Sky (11/12 16:36), fantacalcio.it 55%. Marcatore bwin 6.50 (era 7.00) / Snai 7.50. Si gioca stasera alle 20:45."),
 ("Kalulu","D","Juventus","Juventus-Monza",.90,.95,.90,.90,12.5,16.0,7.5,5.5,0,"Titolare per tutte e quattro le fonti (Gazzetta 11/12 12:32). Marcatore bwin 12.50 / Snai 16.00."),
 ("Chalobah","D","Como","Como-Bologna",.55,.55,.90,.90,10.5,9.0,14.5,5.5,0,"Titolare per Gazzetta (11/12 12:47) e Sky; ballottaggio con Kempf per fantacalcio.it e SosFanta (55%). Marcatore bwin 10.50 / Snai 9.00."),
 ("Gallo","D","Lecce","Lecce-Sassuolo",.90,.95,.90,.90,15.0,16.0,6.0,6.25,0,"Titolare per tutte e quattro le fonti (Gazzetta 11/12 12:48). Marcatore bwin 15.00 / Snai 16.00, assist bwin 6.00."),
-("Alajbegovic","C","Juventus","Juventus-Monza",.60,.60,.90,.90,3.0,2.75,3.9,5.25,0,"Titolare per Gazzetta (11/12 12:32) e Sky; ballottaggio con Boga per fantacalcio.it e SosFanta (60%). Marcatore bwin 3.00 / Snai 2.75, assist bwin 3.90."),
+("Alajbegovic","C","Juventus","Juventus-Monza",.60,.60,.90,.90,3.0,2.75,3.9,6.0,0,"Titolare per Gazzetta (11/12 12:32) e Sky; ballottaggio con Boga per fantacalcio.it e SosFanta (60%). Marcatore bwin 3.00 / Snai 2.75, assist bwin 3.90."),
 ("Gudmundsson A.","C","Lazio","Lazio-Roma",.12,.05,.12,.12,None,None,None,None,0,"🔴 Panchina per tutte e quattro le fonti (SosFanta 5%). Assente dai mercati bwin di Lazio-Roma; Snai 3.50 non usata."),
 ("Kone M.","C","Roma","Lazio-Roma",.90,.95,.90,.90,8.75,9.0,7.5,2.3,0,"Titolare per tutte e quattro le fonti (Gazzetta 11/12 13:14). Marcatore bwin 8.75 / Snai 9.00, cartellino bwin 2.30 (derby)."),
 ("Jones C.","C","Inter","Inter-Torino",.60,.49,.12,.12,5.5,4.5,4.8,7.5,0,"⚠️ Ballottaggio con Mkhitaryan: fantacalcio.it 60%, SosFanta 49%; panchina per Gazzetta (11/12 13:38) e Sky (11/12 15:36, centrocampo Barella-Stankovic-Sucic). Marcatore bwin 5.50 / Snai 4.50."),
