@@ -1,377 +1,168 @@
 {
- "giornata": "14",
- "rilevate": "2026-12-04T21:12+01:00",
+ "giornata": "15",
+ "rilevate": "2026-12-11T09:32+01:00",
  "fonte": "bwin + Snai (browser, passata locale)",
  "partite": {
-  "Frosinone-Inter": "sab 05/12 18:00",
-  "Milan-Parma": "dom 06/12 20:45",
-  "Napoli-Lecce": "sab 05/12 20:45",
-  "Juventus-Udinese": "dom 06/12 18:00",
-  "Monza-Como": "sab 05/12 15:00",
-  "Fiorentina-Cagliari": "lun 07/12 20:45",
-  "Lazio-Atalanta": "dom 06/12 15:00",
-  "Bologna-Roma": "ven 04/12 20:45",
-  "Genoa-Torino": "dom 06/12 12:30"
+  "Juventus-Monza": "lun 14/12 20:45",
+  "Parma-Fiorentina": "dom 13/12 18:00",
+  "Como-Bologna": "sab 12/12 20:45",
+  "Lazio-Roma": "dom 13/12 12:30",
+  "Napoli-Milan": "dom 13/12 20:45",
+  "Inter-Torino": "dom 13/12 15:00",
+  "Lecce-Sassuolo": "sab 12/12 18:00",
+  "Udinese-Frosinone": "ven 11/12 20:45",
+  "Atalanta-Genoa": "lun 14/12 18:30"
  },
  "quote": {
-  "Thuram": {
-   "qg": 1.85,
-   "qgs": 1.8,
-   "qa": 4.1,
-   "qc": 5.5
-  },
-  "Pulisic": {
-   "qg": 2.25,
-   "qgs": 2.0,
-   "qa": 2.95,
-   "qc": 7.75
-  },
-  "Ramos G.": {
-   "qg": 1.88,
-   "qgs": 1.8,
-   "qa": 4.8,
-   "qc": 6.25
-  },
-  "Politano": {
-   "qg": 3.1,
-   "qgs": 2.5,
-   "qa": 2.85,
-   "qc": 7.0
-  },
   "Woltemade": {
-   "qg": 2.25,
-   "qgs": 2.5,
-   "qa": 5.25,
-   "qc": 6.5
-  },
-  "Alajbegovic": {
-   "qg": 3.1,
-   "qgs": 3.0,
-   "qa": 4.1,
-   "qc": 6.25
-  },
-  "Chalobah": {
-   "qg": 8.5,
-   "qgs": 7.5,
-   "qa": 12.5,
-   "qc": 7.25
-  },
-  "Pellegrino M.": {
    "qg": 2.35,
    "qgs": 2.4,
-   "qa": 5.75,
-   "qc": 5.0
+   "qa": 5.25,
+   "qc": 6.0
   },
-  "Pavlovic": {
-   "qg": 9.25,
-   "qgs": 16.0,
-   "qa": 11.0,
-   "qc": 5.5
+  "Alajbegovic": {
+   "qg": 3.0,
+   "qgs": 2.75,
+   "qa": 4.0,
+   "qc": 6.0
+  },
+  "Pellegrino M.": {
+   "qg": 2.25,
+   "qgs": 2.25,
+   "qa": 5.5,
+   "qc": 5.0
   },
   "Kalulu": {
-   "qg": 13.5,
+   "qg": 12.5,
    "qgs": 16.0,
    "qa": 7.5,
-   "qc": 7.0
+   "qc": 5.75
   },
-  "Gudmundsson A.": {
-   "qg": 3.3,
+  "Gonzalez N.": {
+   "qg": 3.2,
    "qgs": 2.75,
-   "qa": 4.8,
-   "qc": 5.5
-  },
-  "Lulli": {
-   "qg": 9.75,
-   "qgs": 12.0,
-   "qa": 5.25,
-   "qc": 4.8
-  },
-  "Jones C.": {
-   "qg": 4.6,
-   "qgs": 4.5,
    "qa": 4.6,
-   "qc": 6.0
-  },
-  "Doekhi": {
-   "qg": 9.5,
-   "qgs": 16.0,
-   "qa": 14.0,
-   "qc": 5.0
-  },
-  "Bernardeschi": {
-   "qg": 4.33,
-   "qgs": 5.0,
-   "qa": 6.25,
-   "qc": 4.1
-  },
-  "Kone M.": {
-   "qg": 7.25,
-   "qgs": 9.0,
-   "qa": 7.25,
-   "qc": 3.4
-  },
-  "Comuzzo": {
-   "qg": 17.0,
-   "qgs": 33.0,
-   "qa": 17.5,
-   "qc": 4.6
-  },
-  "Vojvoda": {
-   "qg": 9.5,
-   "qgs": 12.0,
-   "qa": 7.75,
    "qc": 5.25
   },
+  "Chalobah": {
+   "qg": 10.5,
+   "qgs": 9.0,
+   "qa": 14.5,
+   "qc": 5.25
+  },
+  "Lulli": {
+   "qg": 7.0,
+   "qgs": 12.0,
+   "qa": 4.6,
+   "qc": 3.0
+  },
+  "Pulisic": {
+   "qg": 3.8,
+   "qgs": 3.25,
+   "qa": 5.0,
+   "qc": 5.25
+  },
+  "Jones C.": {
+   "qg": 5.25,
+   "qgs": 4.5,
+   "qa": 4.8,
+   "qc": 6.25
+  },
+  "Ramos G.": {
+   "qg": 3.3,
+   "qgs": 3.25,
+   "qa": 8.75,
+   "qc": 5.0
+  },
+  "Politano": {
+   "qg": 5.0,
+   "qgs": 4.0,
+   "qa": 4.0,
+   "qc": 5.25
+  },
+  "Kone M.": {
+   "qg": 8.75,
+   "qgs": 9.0,
+   "qa": 7.5,
+   "qc": 2.8
+  },
   "Gallo": {
-   "qg": 20.0,
-   "qgs": 33.0,
-   "qa": 8.5,
-   "qc": 6.0
+   "qg": 15.0,
+   "qgs": 16.0,
+   "qa": 6.0,
+   "qc": 6.5
+  },
+  "Vojvoda": {
+   "qg": 6.5,
+   "qgs": 7.5,
+   "qa": 5.75,
+   "qc": 5.5
+  },
+  "Bernardeschi": {
+   "qg": 5.25,
+   "qgs": 6.0,
+   "qa": 6.5,
+   "qc": 4.75
   },
   "Provedel": {
    "qg": null,
    "qgs": null,
    "qa": null,
-   "qc": 12.0
+   "qc": 14.5
   },
   "Martinez Jo.": {
    "qg": null,
    "qgs": null,
    "qa": null,
-   "qc": 10.5
+   "qc": 12.5
+  },
+  "Doekhi": {
+   "qg": 12.0,
+   "qgs": 16.0,
+   "qa": 16.0,
+   "qc": 3.25
+  },
+  "Pavlovic": {
+   "qg": 15.0,
+   "qgs": 25.0,
+   "qa": 17.5,
+   "qc": 3.25
+  },
+  "Comuzzo": {
+   "qg": 18.5,
+   "qgs": 33.0,
+   "qa": 20.0,
+   "qc": 4.33
   },
   "Skorupski": {
    "qg": null,
    "qgs": null,
    "qa": null,
-   "qc": 9.25
+   "qc": 6.5
   }
  },
  "match": {
-  "Bologna-Roma": {
-   "home": "Bologna",
-   "away": "Roma",
-   "when": "ven 04/12 20:45",
+  "Udinese-Frosinone": {
+   "home": "Udinese",
+   "away": "Frosinone",
+   "when": "ven 11/12 20:45",
    "bwin": {
     "odds": [
-     4.33,
+     2.9,
      3.6,
-     1.77
+     2.2
     ],
     "ou": [
-     1.78,
-     1.9,
-     2.5
-    ]
-   },
-   "snai": {
-    "odds": [
-     4.75,
-     3.6,
-     1.75
-    ],
-    "ou": [
-     1.75,
-     1.95,
-     2.5
-    ]
-   }
-  },
-  "Monza-Como": {
-   "home": "Monza",
-   "away": "Como",
-   "when": "sab 05/12 15:00",
-   "bwin": {
-    "odds": [
-     6.25,
-     4.8,
-     1.42
-    ],
-    "ou": [
-     1.47,
-     2.45,
-     2.5
-    ]
-   },
-   "snai": {
-    "odds": [
-     7.0,
-     4.75,
-     1.44
-    ],
-    "ou": [
-     1.47,
-     2.5,
-     2.5
-    ]
-   }
-  },
-  "Frosinone-Inter": {
-   "home": "Frosinone",
-   "away": "Inter",
-   "when": "sab 05/12 18:00",
-   "bwin": {
-    "odds": [
-     5.0,
-     4.8,
-     1.51
-    ],
-    "ou": [
-     1.25,
-     3.6,
-     2.5
-    ]
-   },
-   "snai": {
-    "odds": [
-     5.25,
-     5.25,
-     1.47
-    ],
-    "ou": [
-     1.2,
-     4.0,
-     2.5
-    ]
-   }
-  },
-  "Napoli-Lecce": {
-   "home": "Napoli",
-   "away": "Lecce",
-   "when": "sab 05/12 20:45",
-   "bwin": {
-    "odds": [
-     1.36,
-     5.0,
-     7.75
-    ],
-    "ou": [
-     1.58,
-     2.2,
-     2.5
-    ]
-   },
-   "snai": {
-    "odds": [
-     1.36,
-     5.25,
-     8.5
-    ],
-    "ou": [
-     1.5,
-     2.4,
-     2.5
-    ]
-   }
-  },
-  "Genoa-Torino": {
-   "home": "Genoa",
-   "away": "Torino",
-   "when": "dom 06/12 12:30",
-   "bwin": {
-    "odds": [
-     2.25,
-     3.1,
-     3.3
-    ],
-    "ou": [
-     2.15,
-     1.6,
-     2.5
-    ]
-   },
-   "snai": {
-    "odds": [
-     2.25,
-     3.0,
-     3.5
-    ],
-    "ou": [
-     2.2,
-     1.6,
-     2.5
-    ]
-   }
-  },
-  "Lazio-Atalanta": {
-   "home": "Lazio",
-   "away": "Atalanta",
-   "when": "dom 06/12 15:00",
-   "bwin": {
-    "odds": [
-     1.93,
-     3.8,
-     3.3
-    ],
-    "ou": [
-     1.46,
-     2.55,
-     2.5
-    ]
-   },
-   "snai": {
-    "odds": [
-     1.95,
-     3.75,
-     3.5
-    ],
-    "ou": [
-     1.44,
-     2.6,
-     2.5
-    ]
-   }
-  },
-  "Juventus-Udinese": {
-   "home": "Juventus",
-   "away": "Udinese",
-   "when": "dom 06/12 18:00",
-   "bwin": {
-    "odds": [
-     1.43,
-     4.5,
-     6.75
-    ],
-    "ou": [
-     1.75,
-     1.93,
-     2.5
-    ]
-   },
-   "snai": {
-    "odds": [
-     1.42,
-     4.5,
-     7.5
-    ],
-    "ou": [
-     1.75,
-     1.95,
-     2.5
-    ]
-   }
-  },
-  "Milan-Parma": {
-   "home": "Milan",
-   "away": "Parma",
-   "when": "dom 06/12 20:45",
-   "bwin": {
-    "odds": [
-     1.21,
-     6.5,
-     11.5
-    ],
-    "ou": [
-     1.51,
+     1.52,
      2.35,
      2.5
     ]
    },
    "snai": {
     "odds": [
-     1.22,
-     6.5,
-     13.0
+     3.0,
+     3.6,
+     2.25
     ],
     "ou": [
      1.5,
@@ -380,27 +171,56 @@
     ]
    }
   },
-  "Venezia-Sassuolo": {
-   "home": "Venezia",
-   "away": "Sassuolo",
-   "when": "lun 07/12 18:30",
+  "Cagliari-Venezia": {
+   "home": "Cagliari",
+   "away": "Venezia",
+   "when": "sab 12/12 15:00",
    "bwin": {
     "odds": [
-     2.2,
-     3.4,
-     3.1
+     2.55,
+     3.2,
+     2.75
     ],
     "ou": [
-     1.71,
+     1.95,
+     1.75,
+     2.5
+    ]
+   },
+   "snai": {
+    "odds": [
+     2.6,
+     3.2,
+     2.75
+    ],
+    "ou": [
+     2.1,
+     1.65,
+     2.5
+    ]
+   }
+  },
+  "Lecce-Sassuolo": {
+   "home": "Lecce",
+   "away": "Sassuolo",
+   "when": "sab 12/12 18:00",
+   "bwin": {
+    "odds": [
+     2.5,
+     3.4,
+     2.65
+    ],
+    "ou": [
+     1.73,
      1.98,
      2.5
     ]
    },
    "snai": {
     "odds": [
-     2.15,
+     2.6,
      3.25,
-     3.25
+     2.7
     ],
     "ou": [
      1.75,
@@ -409,15 +229,102 @@
     ]
    }
   },
-  "Fiorentina-Cagliari": {
-   "home": "Fiorentina",
-   "away": "Cagliari",
-   "when": "lun 07/12 20:45",
+  "Como-Bologna": {
+   "home": "Como",
+   "away": "Bologna",
+   "when": "sab 12/12 20:45",
    "bwin": {
     "odds": [
-     1.65,
-     4.0,
-     4.75
+     1.58,
+     3.9,
+     5.25
+    ],
+    "ou": [
+     1.75,
+     1.95,
+     2.5
+    ]
+   },
+   "snai": {
+    "odds": [
+     1.62,
+     3.75,
+     5.75
+    ],
+    "ou": [
+     1.75,
+     1.95,
+     2.5
+    ]
+   }
+  },
+  "Lazio-Roma": {
+   "home": "Lazio",
+   "away": "Roma",
+   "when": "dom 13/12 12:30",
+   "bwin": {
+    "odds": [
+     3.4,
+     3.5,
+     2.05
+    ],
+    "ou": [
+     1.57,
+     2.25,
+     2.5
+    ]
+   },
+   "snai": {
+    "odds": [
+     3.6,
+     3.5,
+     2.0
+    ],
+    "ou": [
+     1.57,
+     2.25,
+     2.5
+    ]
+   }
+  },
+  "Inter-Torino": {
+   "home": "Inter",
+   "away": "Torino",
+   "when": "dom 13/12 15:00",
+   "bwin": {
+    "odds": [
+     1.25,
+     6.75,
+     9.0
+    ],
+    "ou": [
+     1.36,
+     2.9,
+     2.5
+    ]
+   },
+   "snai": {
+    "odds": [
+     1.24,
+     6.5,
+     10.0
+    ],
+    "ou": [
+     1.36,
+     2.9,
+     2.5
+    ]
+   }
+  },
+  "Parma-Fiorentina": {
+   "home": "Parma",
+   "away": "Fiorentina",
+   "when": "dom 13/12 18:00",
+   "bwin": {
+    "odds": [
+     5.25,
+     4.1,
+     1.57
     ],
     "ou": [
      1.68,
@@ -427,9 +334,96 @@
    },
    "snai": {
     "odds": [
-     1.62,
+     5.5,
      4.0,
-     4.75
+     1.55
+    ],
+    "ou": [
+     1.65,
+     2.1,
+     2.5
+    ]
+   }
+  },
+  "Napoli-Milan": {
+   "home": "Napoli",
+   "away": "Milan",
+   "when": "dom 13/12 20:45",
+   "bwin": {
+    "odds": [
+     2.2,
+     3.4,
+     3.0
+    ],
+    "ou": [
+     1.73,
+     1.95,
+     2.5
+    ]
+   },
+   "snai": {
+    "odds": [
+     2.2,
+     3.25,
+     3.1
+    ],
+    "ou": [
+     1.75,
+     1.95,
+     2.5
+    ]
+   }
+  },
+  "Atalanta-Genoa": {
+   "home": "Atalanta",
+   "away": "Genoa",
+   "when": "lun 14/12 18:30",
+   "bwin": {
+    "odds": [
+     1.8,
+     3.8,
+     4.0
+    ],
+    "ou": [
+     1.65,
+     2.1,
+     2.5
+    ]
+   },
+   "snai": {
+    "odds": [
+     1.8,
+     3.75,
+     4.0
+    ],
+    "ou": [
+     1.6,
+     2.2,
+     2.5
+    ]
+   }
+  },
+  "Juventus-Monza": {
+   "home": "Juventus",
+   "away": "Monza",
+   "when": "lun 14/12 20:45",
+   "bwin": {
+    "odds": [
+     1.41,
+     4.75,
+     6.75
+    ],
+    "ou": [
+     1.66,
+     2.05,
+     2.5
+    ]
+   },
+   "snai": {
+    "odds": [
+     1.42,
+     4.75,
+     6.5
     ],
     "ou": [
      1.65,
