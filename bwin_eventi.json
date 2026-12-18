@@ -1,17 +1,17 @@
 {
-  "giornata": 15,
-  "aggiornato": "11/12/2026",
+  "giornata": 16,
+  "aggiornato": "18/12/2026",
   "nota": "Link alle schede evento bwin della giornata. La griglia della pagina Serie A si disegna solo col pannello del browser visibile, ma i link di TUTTE le partite sono comunque nel sorgente della pagina anche a pannello nascosto: [...new Set(document.documentElement.outerHTML.match(/eventi\\/[a-z0-9-]+:\\d+/g))] (trovato il 18/11/2026). Le schede evento si leggono anche a pannello nascosto, quindi i link trovati una volta valgono per tutto il turno.",
   "eventi": {
-    "Udinese-Frosinone": "/it/sports/eventi/udinese-frosinone-2:7921372",
-    "Cagliari-Venezia": "/it/sports/eventi/cagliari-venezia-2:7921935",
-    "Lecce-Sassuolo": "/it/sports/eventi/lecce-sassuolo-2:7921938",
-    "Como-Bologna": "/it/sports/eventi/como-bologna-2:7921951",
-    "Lazio-Roma": "/it/sports/eventi/lazio-roma-2:7922324",
-    "Inter-Torino": "/it/sports/eventi/inter-torino-2:7922638",
-    "Parma-Fiorentina": "/it/sports/eventi/parma-fiorentina-2:7922741",
-    "Napoli-Milan": "/it/sports/eventi/napoli-milan-2:7922691",
-    "Atalanta-Genoa": "/it/sports/eventi/atalanta-genoa-2:7923334",
-    "Juventus-Monza": "/it/sports/eventi/juventus-monza-2:7923338"
+    "Frosinone-Lazio": "/it/sports/eventi/frosinone-lazio-2:7924577",
+    "Lecce-Inter": "/it/sports/eventi/lecce-inter-2:7924571",
+    "Sassuolo-Parma": "/it/sports/eventi/sassuolo-parma-2:7925030",
+    "Milan-Como": "/it/sports/eventi/milan-como-2:7925037",
+    "Roma-Juventus": "/it/sports/eventi/roma-juventus-2:7924978",
+    "Fiorentina-Bologna": "/it/sports/eventi/fiorentina-bologna-2:7925372",
+    "Venezia-Monza": "/it/sports/eventi/venezia-monza-2:7925374",
+    "Torino-Cagliari": "/it/sports/eventi/torino-cagliari-2:7925375",
+    "Genoa-Udinese": "/it/sports/eventi/genoa-udinese-2:7925378",
+    "Atalanta-Napoli": "/it/sports/eventi/atalanta-napoli-2:7925380"
   }
 }
