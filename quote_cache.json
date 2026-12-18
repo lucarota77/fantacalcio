@@ -1,14 +1,14 @@
 {
  "giornata": "16",
- "rilevate": "2026-12-18T13:44+01:00",
+ "rilevate": "2026-12-18T14:44+01:00",
  "fonte": "bwin + Snai (browser, passata locale)",
  "partite": {
   "Lecce-Inter": "ven 18/12 20:45",
   "Milan-Como": "sab 19/12 18:00",
   "Roma-Juventus": "sab 19/12 20:45",
   "Fiorentina-Bologna": "dom 20/12 12:30",
-  "Atalanta-Napoli": "dom 20/12 20:45",
   "Frosinone-Lazio": "ven 18/12 18:30",
+  "Atalanta-Napoli": "dom 20/12 20:45",
   "Genoa-Udinese": "dom 20/12 18:00",
   "Torino-Cagliari": "dom 20/12 15:00"
  },
@@ -20,10 +20,10 @@
    "qc": 6.5
   },
   "Pulisic": {
-   "qg": 3.7,
+   "qg": 3.6,
    "qgs": 3.0,
    "qa": 5.5,
-   "qc": 6.5
+   "qc": 5.75
   },
   "Lulli": {
    "qg": 7.75,
@@ -34,14 +34,20 @@
   "Pellegrino M.": {
    "qg": 2.75,
    "qgs": 2.75,
-   "qa": 8.0,
-   "qc": 4.2
+   "qa": 7.5,
+   "qc": 4.4
+  },
+  "Gudmundsson A.": {
+   "qg": 3.25,
+   "qgs": 2.5,
+   "qa": 4.5,
+   "qc": 5.25
   },
   "Ramos G.": {
    "qg": 3.1,
    "qgs": 2.75,
    "qa": 10.0,
-   "qc": 5.5
+   "qc": 5.25
   },
   "Politano": {
    "qg": 4.4,
@@ -56,8 +62,8 @@
    "qc": 5.25
   },
   "Jones C.": {
-   "qg": 6.0,
-   "qgs": 4.5,
+   "qg": 5.75,
+   "qgs": 5.0,
    "qa": 5.25,
    "qc": 7.25
   },
@@ -65,7 +71,7 @@
    "qg": 4.33,
    "qgs": 4.5,
    "qa": 5.75,
-   "qc": 4.2
+   "qc": 3.5
   },
   "Doekhi": {
    "qg": 10.5,
@@ -86,16 +92,10 @@
    "qc": 4.1
   },
   "Kone M.": {
-   "qg": 9.25,
+   "qg": 9.0,
    "qgs": 9.0,
-   "qa": 9.25,
+   "qa": 9.0,
    "qc": 3.5
-  },
-  "Pavlovic": {
-   "qg": 16.0,
-   "qgs": 25.0,
-   "qa": 16.0,
-   "qc": 4.6
   },
   "Gonzalez N.": {
    "qg": 5.0,
@@ -103,17 +103,23 @@
    "qa": 7.5,
    "qc": 3.9
   },
+  "Pavlovic": {
+   "qg": 16.0,
+   "qgs": 25.0,
+   "qa": 16.0,
+   "qc": 3.9
+  },
   "Chalobah": {
    "qg": 14.0,
    "qgs": 12.0,
    "qa": 23.0,
-   "qc": 4.8
+   "qc": 5.0
   },
   "Vojvoda": {
    "qg": 8.25,
-   "qgs": 9.0,
+   "qgs": 12.0,
    "qa": 7.25,
-   "qc": 4.6
+   "qc": 4.75
   },
   "Provedel": {
    "qg": null,
@@ -122,9 +128,9 @@
    "qc": 15.5
   },
   "Kalulu": {
-   "qg": 23.0,
+   "qg": 21.0,
    "qgs": 33.0,
-   "qa": 13.5,
+   "qa": 13.0,
    "qc": 4.5
   },
   "Martinez Jo.": {
@@ -143,7 +149,7 @@
    "qg": null,
    "qgs": null,
    "qa": null,
-   "qc": 8.5
+   "qc": 8.0
   }
  },
  "match": {
@@ -167,7 +173,7 @@
     "odds": [
      3.2,
      3.75,
-     2.05
+     2.1
     ],
     "ou": [
      1.33,
